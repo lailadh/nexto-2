@@ -1,0 +1,228 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Verdana, sans-serif;
+}
+
+/*page1*/
+/*header/hero/botton*/
+
+header {
+  display: flex;
+  justify-content: space-between;
+  background-color: #a1066d;
+  padding: 3px 10px;
+  align-items: center;
+  /*dertha 3la 9bel header o id*/
+  position: sticky;
+  top: 0;
+}
+.logo {
+  font-weight: bold;
+  color: white;
+  font-size: 20px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  font-family: Caprasimo, sans-serif;
+  font-size: 50px;
+  margin-bottom: auto;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  margin: 20px;
+}
+
+.hero {
+  justify-content: space-between;
+  padding: 50px;
+  align-items: center;
+  padding: 40;
+  display: flex;
+}
+.hero-right img {
+  width: 500px;
+}
+
+.hero-left {
+  max-width: 1200px;
+}
+.hero-left h2 {
+  font-size: 60px;
+  color: #ad0c77;
+  font-family: Caprasimo;
+  padding: 6px 40px;
+}
+.hero-left p {
+  font-family: Abhaya Libre Medium;
+  color: rgb(32, 30, 30);
+  font-size: 30px;
+}
+
+.btn {
+  background-color: #ffffff;
+  color: rgb(215, 1, 168);
+  padding: 10px 10px;
+  border-radius: 25px;
+  text-decoration: none;
+  margin-right: 10px;
+  display: inline-block;
+  font-weight: bold;
+  font-family: Caprasimo;
+  padding: 10px 40px;
+  border:
+    2px,
+    solid black;
+}
+.btn:hover {
+  background-color: #000000;
+}
+
+/*cards*/
+
+section h2 {
+  font-family: Caprasimo;
+  color: #a1066d;
+  font-size: 50px;
+  text-align: center;
+  margin: 50px;
+}
+.cards {
+  gap: 10px;
+
+  display: flex;
+}
+
+.fonctionnalite-card {
+  width: 25%;
+  background: #ffffff;
+  padding: 30px;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: 0.3s;
+}
+.fonctionnalite-card:hover {
+  transform: translateY(-8px);
+}
+.fonctionnalite-card img {
+  width: 70px;
+  margin-bottom: 15px;
+}
+.fonctionnalite-card h3 {
+  font-family: Caprasimo;
+  color: #a1066d;
+  font-size: 25px;
+}
+.fonctionnalite-card p {
+  font-family: Caprasimo;
+  font-size: 20px;
+  color: rgb(59, 55, 55);
+}
+/*section  akhra marche*/
+.number {
+  padding: 30px, 30px;
+  text-align: center;
+}
+
+.sps h3 {
+  font-family: Caprasimo;
+  font-size: 25px;
+}
+.sp p {
+  font-family: Caprasimo;
+  color: rgb(80, 80, 80);
+  font-size: 20px;
+}
+.sps {
+  display: flex;
+  justify-content: center; /* bax yjiwni center m9adin*/
+  gap: 100px;
+  font-family: Caprasimo;
+}
+
+.circle {
+  width: 60px;
+  height: 60px;
+  background-color: #a1066d;
+  color: white;
+  font-size: 30px;
+  font-weight: bold;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: 0 auto 20px;
+}
+
+.sp {
+  width: 300px;
+  text-align: center;
+}
+/* wslna les avantage*/
+.avantages {
+  text-align: center;
+  background-color: #fb98da;
+  padding: px;
+}
+.avtgs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+.check {
+  margin-right: 10px; /* espace bin chek w titre*/
+  color: rgb(62, 0, 55);
+  font-weight: bold;
+  font-size: 34px;
+}
+.avtgs p {
+  color: #000000;
+  font-family: caprasimo;
+
+  font-size: 30px;
+}
+/*contact*/
+.contac h3 {
+  font-family: Caprasimo;
+  font-size: 25px;
+  color: #a1066d;
+}
+
+.contacts {
+  padding: 30px 30px;
+  text-align: center;
+}
+
+.contac p {
+  font-family: Caprasimo;
+  font-size: 19px;
+  color: #747273;
+}
+.conta {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.conta div {
+  flex: 1;
+}
+
+/*footer*/
+.footer {
+  background-color: #b6087c;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
